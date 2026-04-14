@@ -1,0 +1,12 @@
+# MindOS auto-generated
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.sync-conflict
+node_modules/
+.obsidian/
+
+# MindOS system files (regenerated on update, not user content)
+INSTRUCTION.md
